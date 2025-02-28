@@ -15,7 +15,7 @@
 
 - `YDebugGiveWeapon <Weapon>`List of weapons [here](#weapons)
 - `YDebugGiveKit <KIT>` List of kits [here](#kits)
-- `MaxGame` Give suit level 6 and 10.000 Credits
+- `MaxGame` Give suit level 6 and 10.000 Credits to every player
 - `ChangeKit` Switch kit
 - `Bike` Summon a bike
 - `ChangeBanners` Change equipped banners
