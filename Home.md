@@ -14,4 +14,4 @@ Welcome to the Prospect wiki!
 ## Credits
 
 [Arkait](https://github.com/Arkai-t)
-Anty
+[Anty](https://github.com/antykoko)
