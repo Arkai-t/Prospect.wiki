@@ -81,7 +81,7 @@
 | `WP_A_HVY_Shell_01` | Karla |
 | `WP_D_LMG_Energy_01` | ICA Guarantee |
 | `WP_D_Pistol_Bullet_02` | Revolver |
-| `WP_A_AR_Bullet_02` | New Kor-47 |
+| `WP_A_AR_Bullet_02` | Kassav-77 |
 | `WP_A_LMG_Needle_01` | KOR LMG |
 | `Pistol_Gamma_Sniper01` | Sniper pistol |
 | `Exotic_Alpha_FusionRig01` | Experimental Weapon |
