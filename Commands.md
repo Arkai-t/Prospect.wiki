@@ -2,9 +2,11 @@
 > Some of these commands are case-sensitive.
 
 - `open <MAP>?<PARAMETERS_OPTIONNAL>` List of maps [here](#maps).
+- `open <@IP>` Join a server
 - `ToggleFlashlight`
 - `ToggleHud`
 - `suicide` Foam yourself
+- `setname <YourName>` Change your name (No character limit).
 
 ## Other commands
 
