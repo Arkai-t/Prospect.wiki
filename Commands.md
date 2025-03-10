@@ -7,6 +7,8 @@
 - `ToggleHud`
 - `suicide` Foam yourself
 - `setname <YourName>` Change your name (No character limit).
+- `ChangeBanners` Change equipped banners
+- `ChangeEmotes` Change equipped emotes
 
 ## Other commands
 
@@ -18,8 +20,6 @@
 - `MaxGame` Give suit level 6 and 10.000 Credits
 - `ChangeKit` Switch kit
 - `Bike` Summon a bike
-- `ChangeBanners` Change equipped banners
-- `ChangeEmotes` Change equipped emotes
 - `teleport`
 - `destroytarget`
 - `ToggleDebugCamera`
