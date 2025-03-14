@@ -17,12 +17,15 @@
 
 - `YDebugGiveWeapon <Weapon>`List of weapons [here](#weapons)
 - `YDebugGiveKit <KIT>` List of kits [here](#kits)
-- `MaxGame` Give suit level 6 and 10.000 Credits
 - `ChangeKit` Switch kit
 - `Bike` Summon a bike
 - `teleport`
 - `destroytarget`
 - `ToggleDebugCamera`
+
+### Server commands
+- `MaxGame` Give suit level 6 and 10.000 Credits
+- `OpenServer <NumMap>` Launch you into a lobby then transport you into the specified map (Map01: 1, Map02: 2, DeathMatch: 3)
 
 ## Maps
 ### List of maps
