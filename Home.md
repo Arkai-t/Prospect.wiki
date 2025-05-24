@@ -8,7 +8,6 @@ Welcome to the Prospect wiki!
 ## Tools
 
 - https://github.com/UE4SS-RE/RE-UE4SS
-- https://github.com/atenfyr/UAssetGUI
 - https://github.com/4sval/FModel
 
 ## Credits
