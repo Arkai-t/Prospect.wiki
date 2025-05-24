@@ -20,7 +20,6 @@
 - `ChangeKit` Switch kit
 - `Bike` Summon a bike
 - `teleport`
-- `destroytarget`
 - `ToggleDebugCamera`
 
 ### Server commands
